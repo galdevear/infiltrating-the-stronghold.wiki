@@ -1,5 +1,5 @@
 ## Mob
-The Sculk Watcher is a floating eyeball mob that spawns in Strongholds. This mob spawns with a partner which is always another watcher.
+The Sculk Watcher is a floating eyeball mob that spawns in Strongholds. It uses its tendrils to attach itself to the ceiling and watch the area like a security camera. If it sees you its tendrils will trill triggering infested blocks. This mob spawns with a partner which is always another watcher.
 Potential Partners:
 * End Watcher
 * Obsidian Watcher
