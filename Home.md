@@ -1,23 +1,23 @@
 # Features
 
 ## Mobs
-* End Watcher
-* Sculk Watcher
-* Obsidian Watcher
-* Silverfish
-* Endermites
-* Sculkstool
+* [End Watcher](https://github.com/galdevear/infiltrating-the-stronghold/wiki/End-Watcher)
+* [Sculk Watcher](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Sculk-Watcher)
+* [Obsidian Watcher](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Obsidian-Watcher)
+* [Silverfish](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Silverfish)
+* [Endermites](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Endermites)
+* [Sculkstool](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Sculkstool)
 
 ## Chest Loot
-* Stronghold Corridor
-* Stronghold Crossing
-* Stronghold Library
+* [Stronghold Corridor](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Stronghold-Corridor)
+* [Stronghold Crossing](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Stronghold-Crossing)
+* [Stronghold Library](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Stronghold-Library)
 
 ## Blocks
-* Infested Blocks
+* [Infested Blocks](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Infested-Blocks)
 
 ## Recipes
 * End Crystal
 
 ## Throwables
-* Eye of Ender
+* [Eye of Ender](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Eye-of-Ender)
