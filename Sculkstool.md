@@ -1,0 +1,1 @@
+The sculk stool is a little four-legged (tendrils) stool of sculk that follows you around if you punch it. It can be found hidden in the library which will give you the achievement librarian's assistant. Ohhhh, so that's how Sculk got in the stronghold.
