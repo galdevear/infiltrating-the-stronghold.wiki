@@ -9,4 +9,4 @@ It cries a tear once a second which creates a teardrop sound and a dripping wate
 When a watcher dies its eye falls and can be preserved through means such as bubble column stasis chambers. The preserved eye will continue to work in the same way the mob did.
 
 ## Eye of ender
-Default watcher for watcher spawns from Eyes of Ender. See Eye of Ender.
+Potential watcher spawn for eye of ender. Occurs when an eye of ender transforms while lined up with a sculk sensor. See Eye of Ender.
