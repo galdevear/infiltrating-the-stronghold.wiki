@@ -16,8 +16,8 @@
 ## Blocks
 * [Infested Blocks](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Infested-Blocks)
 
-## Recipes
-* End Crystal
+## [Recipes](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Recipes)
+* [End Crystal](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Recipes#end-crystal)
 
 ## Throwables
 * [Eye of Ender](https://github.com/galdevear/infiltrating-the-stronghold/wiki/Eye-of-Ender)
