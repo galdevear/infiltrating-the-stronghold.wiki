@@ -15,8 +15,6 @@
 
 ## Blocks
 * Infested Blocks
-* Stone Pressure Plate
-* Stone Button
 
 ## Recipes
 * End Crystal
