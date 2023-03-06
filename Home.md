@@ -19,8 +19,5 @@
 ## Recipes
 * End Crystal
 
-## Redstone
-* Watcher Eyes
-
 ## Throwables
 * Eye of Ender
